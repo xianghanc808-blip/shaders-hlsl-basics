@@ -130,13 +130,13 @@ Material:
     - _ClearCoatSmoothness: 0
     - _Cull: 0
     - _Cutoff: 0.5
-    - _CutoffHeight: -0.18
+    - _CutoffHeight: -0.23
     - _CycleSpeed: 0.4
     - _DetailAlbedoMapScale: 1
     - _DetailNormalMapScale: 1
     - _DstBlend: 0
     - _DstBlendAlpha: 0
-    - _EdgeThickness: 0.025
+    - _EdgeThickness: 0.009
     - _EnvironmentReflections: 1
     - _FresnelPower: 4
     - _FresnelStrength: 0.15

@@ -88,7 +88,7 @@ public class OutlineFeature : ScriptableRendererFeature
             using (var builder = renderGraph.AddRasterRenderPass<CopyPassData>("Outline_CopyColor", out var passData, profilingSampler))
             {
                 passData.inputTexture = resourceData.activeColorTexture;
-
+                
                 builder.UseTexture(resourceData.activeColorTexture, AccessFlags.Read);
                 builder.SetRenderAttachment(colorCopy, 0, AccessFlags.Write);
                 

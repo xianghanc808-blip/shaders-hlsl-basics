@@ -1,4 +1,4 @@
-Shader "Basics/PostProcess/Outline"
+Shader "Basics/Outline"
 {
     SubShader
     {
